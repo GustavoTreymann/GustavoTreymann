@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/dados-SQL%20%C2%B7%20PySpark-d97757?style=for-the-badge&labelColor=0d1117" alt="SQL e PySpark">
   <img src="https://img.shields.io/badge/automa%C3%A7%C3%A3o-n8n%20%C2%B7%20Python-d97757?style=for-the-badge&labelColor=0d1117" alt="n8n e Python">
   <img src="https://img.shields.io/badge/IA-agentes%20%2B%20Claude%20Code-d97757?style=for-the-badge&labelColor=0d1117" alt="Agentes de IA">
+  <img src="https://img.shields.io/badge/docs-processos%20no%20Obsidian-d97757?style=for-the-badge&logo=obsidian&logoColor=d97757&labelColor=0d1117" alt="Documentação de processos no Obsidian">
 </p>
 
 <img src="assets/dots.svg" alt="" width="100%">
@@ -25,7 +26,7 @@ dia_a_dia:
   - consultas em SQL e PySpark
   - automações em n8n, Power Automate e Python   # +100 no ar
   - agentes de IA com aprovação humana
-documentação: Obsidian, tudo escrito
+  - documentação de processos via Obsidian
 procurando: vaga de BI / Dados Jr.
 ```
 
@@ -54,6 +55,7 @@ dados ......... SQL · PySpark · pandas · Excel · Power BI (DAX)
 automação ..... n8n · Power Automate · Python · APIs REST · webhooks
 marketplaces .. Mercado Livre · Amazon · Shopee · Magalu · Shein · Tray
 ia ............ Claude Code · Codex · Antigravity · Gemini
+documentação .. documentação de processos via Obsidian
 ```
 
 <img src="assets/dots.svg" alt="" width="100%">
