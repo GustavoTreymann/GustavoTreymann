@@ -65,6 +65,7 @@ documentação .. documentação de processos via Obsidian
 
 <p>
   <a href="mailto:gustavotreymann@hotmail.com"><img src="https://img.shields.io/badge/e--mail-gustavotreymann%40hotmail.com-0d1117?style=for-the-badge&logo=maildotru&logoColor=d97757" alt="E-mail"></a>
+  <a href="https://gustavotreymann.github.io"><img src="https://img.shields.io/badge/portf%C3%B3lio-gustavotreymann.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=d97757" alt="Portfólio"></a>
 </p>
 
 <p align="center">
