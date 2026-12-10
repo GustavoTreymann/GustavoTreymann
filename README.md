@@ -36,8 +36,8 @@ procurando: vaga de BI / Dados Jr.
 
 | projeto | o que faz | stack |
 | --- | --- | --- |
-| **Ecossistema** | Sistema interno web: CRM com funil, tarefas em Kanban, projetos, produção, relatórios, Ads e Comitê de metas. 131 PRs entregues. | Next.js · TypeScript · PostgreSQL · Prisma |
-| **Tiny → Mercado Livre** | Publica produtos do ERP como anúncios. 14.625 registros lidos, 742 produtos-pai, 300+ anúncios. | Node.js · TypeScript · APIs REST |
+| **Ecossistema** | Sistema interno web: CRM com funil, tarefas em Kanban, projetos, produção, relatórios, Ads e Comitê de metas. 131 PRs entregues. | PostgreSQL · Prisma · Tailwind |
+| **Tiny → Mercado Livre** | Publica produtos do ERP como anúncios. 14.625 registros lidos, 742 produtos-pai, 300+ anúncios. | Node.js · APIs REST |
 | **Bot de ofertas** | Coleta ofertas e posta sozinho em grupos de WhatsApp, cria grupo novo quando lota. 193 testes. | n8n · Evolution API · JavaScript |
 | **Equipe de agentes** | 12 agentes de IA (roteiro, narração, montagem, revisão, publicação) para 3 canais do YouTube. | Claude Code · Whisper · ffmpeg |
 | **Social media automatizado** | Gera as postagens de um perfil do Instagram com IA: tema, legenda e arte, prontas para publicar. | n8n · IA generativa · API do Instagram |
@@ -48,7 +48,7 @@ procurando: vaga de BI / Dados Jr.
 ### `$ ./stack --list`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,postgres,js,ts,nodejs,nextjs,react,tailwind,prisma,docker,git,github,vscode,obsidian&theme=dark" alt="Python, PostgreSQL, JavaScript, TypeScript, Node.js, Next.js, React, Tailwind, Prisma, Docker, Git, GitHub, VS Code, Obsidian">
+  <img src="https://skillicons.dev/icons?i=py,postgres,js,nodejs,tailwind,prisma,docker,git,github,vscode,obsidian&theme=dark" alt="Python, PostgreSQL, JavaScript, Node.js, Tailwind, Prisma, Docker, Git, GitHub, VS Code, Obsidian">
 </p>
 
 ```text
