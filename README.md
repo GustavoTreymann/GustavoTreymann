@@ -60,13 +60,6 @@ documentação .. documentação de processos via Obsidian
 
 <img src="assets/dots.svg" alt="" width="100%">
 
-### `$ git log --stats`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GustavoTreymann&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d97757&icon_color=d97757&text_color=e6edf3&count_private=true" alt="Estatísticas do GitHub" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoTreymann&layout=compact&hide_border=true&bg_color=0d1117&title_color=d97757&text_color=e6edf3" alt="Linguagens mais usadas" height="165">
-</p>
-
 ### `$ ping gustavo`
 
 <p>
