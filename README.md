@@ -40,7 +40,8 @@ procurando: vaga de BI / Dados Jr.
 | **Tiny → Mercado Livre** | Publica produtos do ERP como anúncios. 14.625 registros lidos, 742 produtos-pai, 300+ anúncios. | Node.js · TypeScript · APIs REST |
 | **Bot de ofertas** | Coleta ofertas e posta sozinho em grupos de WhatsApp, cria grupo novo quando lota. 193 testes. | n8n · Evolution API · JavaScript |
 | **Equipe de agentes** | 12 agentes de IA (roteiro, narração, montagem, revisão, publicação) para 3 canais do YouTube. | Claude Code · Whisper · ffmpeg |
-| **Cortes automáticos** | Escolhe os momentos de uma live pelo pico do chat, corta, legenda e só agenda depois do meu ok no WhatsApp. | n8n · ffmpeg · yt-dlp |
+| **Social media automatizado** | Gera as postagens de um perfil do Instagram com IA: tema, legenda e arte, prontas para publicar. | n8n · IA generativa · API do Instagram |
+| **Blog 100% automatizado** | Escolhe o tema, escreve o artigo com IA, cria a imagem e publica no blog, sem ninguém digitar nada. | n8n · IA generativa · API do blog |
 
 <img src="assets/dots.svg" alt="" width="100%">
 
