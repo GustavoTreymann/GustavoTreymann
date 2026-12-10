@@ -36,6 +36,7 @@ procurando: vaga de BI / Dados Jr.
 
 | projeto | o que faz | stack |
 | --- | --- | --- |
+| **[Previsão de dengue](https://github.com/GustavoTreymann/previsao-dengue-marilia)** | Machine Learning que prevê casos de dengue 4 semanas à frente em Marília-SP. Erra 26% menos que a linha de base. | Python · Pandas · Scikit-learn |
 | **Ecossistema** | Sistema interno web: CRM com funil, tarefas em Kanban, projetos, produção, relatórios, Ads e Comitê de metas. 131 PRs entregues. | PostgreSQL · Prisma · Tailwind |
 | **Tiny → Mercado Livre** | Publica produtos do ERP como anúncios. 14.625 registros lidos, 742 produtos-pai, 300+ anúncios. | Node.js · APIs REST |
 | **Bot de ofertas** | Coleta ofertas e posta sozinho em grupos de WhatsApp, cria grupo novo quando lota. 193 testes. | n8n · Evolution API · JavaScript |
@@ -52,7 +53,8 @@ procurando: vaga de BI / Dados Jr.
 </p>
 
 ```text
-dados ......... SQL · PySpark · pandas · Excel · Power BI (DAX)
+dados ......... SQL · PySpark · Pandas · Excel · Power BI (DAX)
+ml ............ Scikit-learn · Random Forest · validação temporal · Jupyter
 automação ..... n8n · Power Automate · Python · APIs REST · webhooks
 marketplaces .. Mercado Livre · Amazon · Shopee · Magalu · Shein · Tray
 ia ............ Claude Code · Codex · Antigravity · Gemini
