@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" aria-hidden="true">
+<style>
+.bob{animation:bob 1.2s steps(2) infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.eyes{animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{opacity:1}95%{opacity:0}}
+.leg1{animation:step .6s steps(1) infinite}
+.leg0{animation:step .6s steps(1) infinite reverse}
+@keyframes step{0%{opacity:1}50%{opacity:0}}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.walk{animation:walk 9s ease-in-out infinite alternate}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,'JetBrains Mono','Cascadia Code',Consolas,monospace}
+</style>
+<circle cx="9" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="27" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.04s" repeatCount="indefinite"/></circle>
+<circle cx="45" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.09s" repeatCount="indefinite"/></circle>
+<circle cx="63" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.14s" repeatCount="indefinite"/></circle>
+<circle cx="81" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.18s" repeatCount="indefinite"/></circle>
+<circle cx="99" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.22s" repeatCount="indefinite"/></circle>
+<circle cx="117" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.27s" repeatCount="indefinite"/></circle>
+<circle cx="135" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.32s" repeatCount="indefinite"/></circle>
+<circle cx="153" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.36s" repeatCount="indefinite"/></circle>
+<circle cx="171" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.41s" repeatCount="indefinite"/></circle>
+<circle cx="189" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.45s" repeatCount="indefinite"/></circle>
+<circle cx="207" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.49s" repeatCount="indefinite"/></circle>
+<circle cx="225" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.54s" repeatCount="indefinite"/></circle>
+<circle cx="243" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.58s" repeatCount="indefinite"/></circle>
+<circle cx="261" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.63s" repeatCount="indefinite"/></circle>
+<circle cx="279" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.68s" repeatCount="indefinite"/></circle>
+<circle cx="297" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.72s" repeatCount="indefinite"/></circle>
+<circle cx="315" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.77s" repeatCount="indefinite"/></circle>
+<circle cx="333" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.81s" repeatCount="indefinite"/></circle>
+<circle cx="351" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.85s" repeatCount="indefinite"/></circle>
+<circle cx="369" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="387" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.95s" repeatCount="indefinite"/></circle>
+<circle cx="405" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="0.99s" repeatCount="indefinite"/></circle>
+<circle cx="423" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.03s" repeatCount="indefinite"/></circle>
+<circle cx="441" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.08s" repeatCount="indefinite"/></circle>
+<circle cx="459" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.12s" repeatCount="indefinite"/></circle>
+<circle cx="477" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.17s" repeatCount="indefinite"/></circle>
+<circle cx="495" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.22s" repeatCount="indefinite"/></circle>
+<circle cx="513" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.26s" repeatCount="indefinite"/></circle>
+<circle cx="531" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="549" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.35s" repeatCount="indefinite"/></circle>
+<circle cx="567" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle cx="585" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.44s" repeatCount="indefinite"/></circle>
+<circle cx="603" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.48s" repeatCount="indefinite"/></circle>
+<circle cx="621" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.53s" repeatCount="indefinite"/></circle>
+<circle cx="639" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.58s" repeatCount="indefinite"/></circle>
+<circle cx="657" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.62s" repeatCount="indefinite"/></circle>
+<circle cx="675" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.67s" repeatCount="indefinite"/></circle>
+<circle cx="693" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.71s" repeatCount="indefinite"/></circle>
+<circle cx="711" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.75s" repeatCount="indefinite"/></circle>
+<circle cx="729" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="747" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.84s" repeatCount="indefinite"/></circle>
+<circle cx="765" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.89s" repeatCount="indefinite"/></circle>
+<circle cx="783" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.94s" repeatCount="indefinite"/></circle>
+<circle cx="801" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="1.98s" repeatCount="indefinite"/></circle>
+<circle cx="819" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.03s" repeatCount="indefinite"/></circle>
+<circle cx="837" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.07s" repeatCount="indefinite"/></circle>
+<circle cx="855" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.11s" repeatCount="indefinite"/></circle>
+<circle cx="873" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.16s" repeatCount="indefinite"/></circle>
+<circle cx="891" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.21s" repeatCount="indefinite"/></circle>
+<circle cx="909" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.25s" repeatCount="indefinite"/></circle>
+<circle cx="927" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.29s" repeatCount="indefinite"/></circle>
+<circle cx="945" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.34s" repeatCount="indefinite"/></circle>
+<circle cx="963" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.39s" repeatCount="indefinite"/></circle>
+<circle cx="981" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.43s" repeatCount="indefinite"/></circle>
+<circle cx="999" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.47s" repeatCount="indefinite"/></circle>
+<circle cx="1017" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.52s" repeatCount="indefinite"/></circle>
+<circle cx="1035" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.56s" repeatCount="indefinite"/></circle>
+<circle cx="1053" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.61s" repeatCount="indefinite"/></circle>
+<circle cx="1071" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.66s" repeatCount="indefinite"/></circle>
+<circle cx="1089" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="1107" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.75s" repeatCount="indefinite"/></circle>
+<circle cx="1125" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.79s" repeatCount="indefinite"/></circle>
+<circle cx="1143" cy="18" r="3" fill="#d97757"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.83s" repeatCount="indefinite"/></circle>
+<circle cx="1161" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.88s" repeatCount="indefinite"/></circle>
+<circle cx="1179" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.92s" repeatCount="indefinite"/></circle>
+<circle cx="1197" cy="18" r="3" fill="#30363d"><animate attributeName="r" values="2;4;2" dur="3s" begin="2.97s" repeatCount="indefinite"/></circle>
+</svg>

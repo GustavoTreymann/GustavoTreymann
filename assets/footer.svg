@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Clawd andando no rodapé">
+<style>
+.bob{animation:bob 1.2s steps(2) infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.eyes{animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{opacity:1}95%{opacity:0}}
+.leg1{animation:step .6s steps(1) infinite}
+.leg0{animation:step .6s steps(1) infinite reverse}
+@keyframes step{0%{opacity:1}50%{opacity:0}}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.walk{animation:walk 9s ease-in-out infinite alternate}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,'JetBrains Mono','Cascadia Code',Consolas,monospace}
+</style>
+<defs>
+<pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#21262d"/></pattern>
+<clipPath id="r"><rect width="1200" height="170" rx="14"/></clipPath></defs><g clip-path="url(#r)"><rect width="1200" height="170" fill="#0d1117"/>
+<rect width="1200" height="170" fill="url(#d)"/>
+<circle cx="618" cy="134" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="3.4s" begin="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="266" cy="24" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="3.9s" begin="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="134" cy="68" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="970" cy="112" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="618" cy="112" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.9s" begin="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="90" cy="2" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="1.0s" repeatCount="indefinite"/></circle>
+<circle cx="24" cy="134" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="3.0s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="266" cy="90" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.9s" begin="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="926" cy="2" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="4.0s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="772" cy="134" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.1s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="310" cy="90" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="2.1s" begin="2.3s" repeatCount="indefinite"/></circle>
+<circle cx="134" cy="68" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.5s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="24" cy="134" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="3.7s" repeatCount="indefinite"/></circle>
+<circle cx="68" cy="68" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="4.9s" begin="1.6s" repeatCount="indefinite"/></circle>
+<text x="48" y="78" fill="#3fb950" font-size="20">➜ <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">echo "obrigado pela visita"</tspan></text>
+<text x="48" y="114" fill="#e6edf3" font-size="20">obrigado pela visita<tspan class="cur" fill="#d97757"> █</tspan></text>
+<g class="walk"><g id="f" transform="translate(1010 50)" shape-rendering="crispEdges">
+<g class="bob">
+<rect x="18" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="0" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="18" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="9" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="18" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="18" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="18" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="27" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="0" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="9" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="18" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="108" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="117" y="36" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="0" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="9" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="18" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="108" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="117" y="45" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="18" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="27" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="36" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="45" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="54" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="63" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="72" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="81" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="90" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<rect x="99" y="54" width="9.6" height="9.6" fill="#d97757"/>
+<g class="eyes">
+<rect x="36" y="9" width="9" height="18" fill="#161616"/>
+<rect x="81" y="9" width="9" height="18" fill="#161616"/>
+</g></g>
+<g class="leg0">
+<rect x="18" y="63" width="9" height="12.6" fill="#d97757"/>
+<rect x="36" y="63" width="9" height="12.6" fill="#d97757"/>
+<rect x="81" y="63" width="9" height="12.6" fill="#d97757"/>
+<rect x="99" y="63" width="9" height="12.6" fill="#d97757"/>
+</g>
+<g class="leg1">
+<rect x="27" y="63" width="9" height="12.6" fill="#d97757"/>
+<rect x="45" y="63" width="9" height="12.6" fill="#d97757"/>
+<rect x="72" y="63" width="9" height="12.6" fill="#d97757"/>
+<rect x="90" y="63" width="9" height="12.6" fill="#d97757"/>
+</g>
+</g></g>
+</g></svg>

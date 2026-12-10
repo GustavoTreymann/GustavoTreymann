@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Gustavo Treymann, Analista de BI Jr.: dados, automação e IA">
+<style>
+.bob{animation:bob 1.2s steps(2) infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.eyes{animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{opacity:1}95%{opacity:0}}
+.leg1{animation:step .6s steps(1) infinite}
+.leg0{animation:step .6s steps(1) infinite reverse}
+@keyframes step{0%{opacity:1}50%{opacity:0}}
+.cur{animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.walk{animation:walk 9s ease-in-out infinite alternate}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+text{font-family:ui-monospace,'JetBrains Mono','Cascadia Code',Consolas,monospace}
+</style>
+<defs>
+<pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#21262d"/></pattern>
+<clipPath id="r"><rect width="1200" height="360" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#r)"><rect width="1200" height="360" fill="#0d1117"/>
+<rect width="1200" height="360" fill="url(#d)"/>
+<circle cx="442" cy="90" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="4.0s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="750" cy="68" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="3.7s" begin="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="288" cy="24" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="112" cy="288" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.5s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle cx="310" cy="24" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="2.1s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="772" cy="90" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="3.3s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="794" cy="200" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="2.3s" begin="2.3s" repeatCount="indefinite"/></circle>
+<circle cx="266" cy="244" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="68" cy="134" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="4.0s" begin="1.7s" repeatCount="indefinite"/></circle>
+<circle cx="442" cy="310" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="1.0s" repeatCount="indefinite"/></circle>
+<circle cx="244" cy="156" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.7s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="464" cy="310" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="706" cy="288" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.3s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="684" cy="288" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.9s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="772" cy="222" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="4.1s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="816" cy="310" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.5s" begin="3.8s" repeatCount="indefinite"/></circle>
+<circle cx="662" cy="46" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.2s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="794" cy="310" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="4.1s" begin="3.5s" repeatCount="indefinite"/></circle>
+<circle cx="486" cy="2" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="684" cy="24" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="4.3s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle cx="332" cy="266" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="222" cy="310" r="2.2" fill="#58a6ff"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="3.5s" repeatCount="indefinite"/></circle>
+<circle cx="1146" cy="288" r="2.2" fill="#3fb950"><animate attributeName="opacity" values="0;1;0" dur="4.1s" begin="3.9s" repeatCount="indefinite"/></circle>
+<circle cx="948" cy="266" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="310" cy="156" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="3.5s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="354" cy="200" r="2.2" fill="#d97757"><animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
+<rect width="1200" height="40" fill="#161b22"/>
+<circle cx="24" cy="20" r="6.5" fill="#ff5f56"/>
+<circle cx="46" cy="20" r="6.5" fill="#ffbd2e"/>
+<circle cx="68" cy="20" r="6.5" fill="#27c93f"/>
+<text x="600.0" y="25" fill="#7d8590" font-size="14" text-anchor="middle">gustavo@marilia: ~/portfolio — zsh</text>
+<text x="48" y="96" fill="#3fb950" font-size="20">➜ <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="48" y="160" fill="#e6edf3" font-size="54" font-weight="700">Gustavo Treymann</text>
+<text x="48" y="204" font-size="24"><tspan fill="#e6edf3">Analista de BI Jr.</tspan><tspan fill="#d97757"> · dados · automação · IA</tspan></text>
+<text x="48" y="256" fill="#3fb950" font-size="20">➜ <tspan fill="#58a6ff">~</tspan> <tspan fill="#e6edf3">cat skills.txt</tspan></text>
+<clipPath id="t"><rect x="48" y="272" height="34" width="0"><animate attributeName="width" values="0.0;12.0;24.1;36.1;48.2;60.2;72.2;84.3;96.3;108.4;120.4;132.4;144.5;156.5;168.6;180.6;192.6;204.7;216.7;228.8;240.8;252.8;264.9;276.9;289.0;301.0;313.0;325.1;337.1;349.2;361.2;373.2;385.3;397.3;409.4;421.4;433.4;445.5;457.5;469.6;481.6;493.6;505.7;517.7;529.8;541.8;553.8;565.9;577.9;590.0;602.0;614.0;626.1;638.1;650.2;662.2;662.2;0" keyTimes="0.0;0.0082;0.0164;0.0245;0.0327;0.0409;0.0491;0.0573;0.0655;0.0736;0.0818;0.09;0.0982;0.1064;0.1145;0.1227;0.1309;0.1391;0.1473;0.1555;0.1636;0.1718;0.18;0.1882;0.1964;0.2045;0.2127;0.2209;0.2291;0.2373;0.2455;0.2536;0.2618;0.27;0.2782;0.2864;0.2945;0.3027;0.3109;0.3191;0.3273;0.3355;0.3436;0.3518;0.36;0.3682;0.3764;0.3845;0.3927;0.4009;0.4091;0.4173;0.4255;0.4336;0.4418;0.45;.92;1" dur="9s" calcMode="discrete" repeatCount="indefinite"/></rect></clipPath>
+<text x="48" y="296" fill="#d97757" font-size="20" clip-path="url(#t)">SQL · PySpark · Power BI · n8n · Python · agentes de IA</text>
+<rect class="cur" x="716.1999999999999" y="278" width="11" height="22" fill="#e6edf3"/>
+<text x="48" y="338" fill="#7d8590" font-size="15">// Marília/SP · cursando Ciência de Dados na UNIVESP · +100 automações no ar</text>
+<g class="walk"><g id="c" transform="translate(1000 170)" shape-rendering="crispEdges">
+<g class="bob">
+<rect x="24" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="0" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="24" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="12" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="24" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="24" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="24" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="36" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="0" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="12" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="24" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="144" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="156" y="48" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="0" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="12" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="24" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="144" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="156" y="60" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="24" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="36" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="48" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="60" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="72" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="84" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="96" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="108" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="120" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<rect x="132" y="72" width="12.6" height="12.6" fill="#d97757"/>
+<g class="eyes">
+<rect x="48" y="12" width="12" height="24" fill="#161616"/>
+<rect x="108" y="12" width="12" height="24" fill="#161616"/>
+</g></g>
+<g class="leg0">
+<rect x="24" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+<rect x="48" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+<rect x="108" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+<rect x="132" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+</g>
+<g class="leg1">
+<rect x="36" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+<rect x="60" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+<rect x="96" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+<rect x="120" y="84" width="12" height="16.799999999999997" fill="#d97757"/>
+</g>
+</g></g>
+<text x="1016" y="152" fill="#7d8590" font-size="14" class="cur">clawd.exe</text>
+</g></svg>
